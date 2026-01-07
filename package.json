@@ -1,0 +1,30 @@
+{
+  "name": "kafka-producer-consumer-ts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "producer": "ts-node src/producer.ts",
+    "consumer": "ts-node src/consumer.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manoda98/node-kafka-producer-consumer-TS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/manoda98/node-kafka-producer-consumer-TS/issues"
+  },
+  "homepage": "https://github.com/manoda98/node-kafka-producer-consumer-TS#readme",
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
